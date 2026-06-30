@@ -1,0 +1,10 @@
+[
+  {
+    "name": "manish",
+    "surname": "joshi",
+    "email_id": "manish.joshi@gmail.com",
+    "password_hash": "595a85613bc0ab244f54fc678ad42424fe04933ad09de8d471dee23e63c8406d",
+    "password_salt": "781cfcf69165227f9d2b721fdb0b583b",
+    "password_algorithm": "pbkdf2_sha256"
+  }
+]

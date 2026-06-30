@@ -1,0 +1,31 @@
+[project]
+name = "vedic-astrology-api"
+version = "0.1.0"
+description = "Professional Vedic astrology calculation API"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "country-state-city>=0.1.0",
+    "email-validator>=2.3.0",
+    "fastapi>=0.115.0",
+    "pydantic>=2.8.0",
+    "pydantic-settings>=2.4.0",
+    "pyswisseph>=2.10.0",
+    "tzdata>=2025.2",
+    "uvicorn[standard]>=0.30.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx2>=0.28.0",
+    "pytest>=8.3.0",
+    "ruff>=0.6.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

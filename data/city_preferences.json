@@ -1,0 +1,37 @@
+[
+  {
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Pune",
+    "latitude": 18.51957,
+    "longitude": 73.85535
+  },
+  {
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Nagapur",
+    "latitude": 18.87,
+    "longitude": 76.43
+  },
+  {
+    "country": "India",
+    "state": "Delhi",
+    "city": "Delhi",
+    "latitude": 28.65195,
+    "longitude": 77.23149
+  },
+  {
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Nagpur",
+    "latitude": 21.14631,
+    "longitude": 79.08491
+  },
+  {
+    "country": "India",
+    "state": "Bihar",
+    "city": "Patna",
+    "latitude": 25.41667,
+    "longitude": 85.16667
+  }
+]
